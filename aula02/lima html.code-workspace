@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"name": "lima html",
+			"path": ".."
+		},
+		{
+			"name": "python",
+			"path": "../../../Downloads/python"
+		},
+		{
+			"name": "meusite.com.br",
+			"path": "../../../../../xampp/htdocs/meusite.com.br"
+		},
+		{
+			"name": "imc.com.br",
+			"path": "../../../../../xampp/htdocs/imc.com.br"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "lima html"
+	}
+}

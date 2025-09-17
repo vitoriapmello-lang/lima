@@ -1,0 +1,43 @@
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #0f2587;
+    overflow: hidden;
+}
+
+li {
+    float: left;
+}
+
+li {
+    display: block;
+    color: whitesmoke;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+a {
+    display: block;
+    color: whitesmoke;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: rgb(56, 71, 168);
+    font-size: 30px;
+    color: rgb(223, 223, 151);
+}
+
+.sub {
+    display: none;
+    position: absolute;
+    background-color: blueviolet;
+    min-width: 150px;
+    z-index: 1;
+}
+
+li:hover .sub {
+    display: flex;
+}

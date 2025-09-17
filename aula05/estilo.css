@@ -1,0 +1,44 @@
+/* *= aplica em todos os elementos*/
+* {
+    margin: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+/* . classe= aplica a todos os elementos com a classe*/
+.destaque {
+    color: blue;
+    font-weight: bold;
+}
+/* #id= único, para um elemento específico*/
+#tituloprincipal {
+    color: rgb(150, 22, 22);
+    text-align: center;
+}
+/* tag= altera todos os elementos da tag*/
+p {
+    font-size: 18px;
+    line-height: 1.5;
+}
+/*h1, h2, h3= agrupamento de seletores*/
+h1, h2, h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: darkmagenta
+}
+
+h4 {
+    line-height: 1.5; /*espaço entre linhas*/
+    letter-spacing: 2px; /*espaço entre linhas*/
+    word-spacing: 5px; /*espaço entre palvras*/
+}
+
+img {
+    width: 200px;
+    border: 2px solid black;
+    display: block;
+    margin: auto;
+}
+
+ul {
+    list-style-type:decimal-leading-zero;
+    padding-left: 20px;
+}
