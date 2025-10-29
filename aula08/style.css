@@ -1,0 +1,176 @@
+/* Estilos Gerais */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-top: 40px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+/*ativação do grid*/
+/*1. container grid e itens grid*/
+.grid-container {
+    display: grid;
+    background-color: antiquewhite;
+    padding: 10px;
+    gap: 10px;
+}
+.item-grid {
+    background-color: palevioletred;
+    color: white;
+    padding: 2px;
+    font-size: 1.2em;
+    text-align: center;
+    margin: 5px;
+}
+/*1. Grid Básico com Linhas e Colunas Definidas*/
+.basico {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px;
+}
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*2. uso de repeat(), minmax() e fr*/
+.repeat-minmax {
+    grid-template-columns: repeat(4, minmax(100px, 1fr)); /*4 colunas com largura minima de 100px (manter proporção dos itens)*/
+    grid-auto-rows: 100px;
+    gap: 20px;
+}
+
+/*3. Grid Responsivo com auto-fit e minmax()*/
+.auto-fit {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); /*ajusta o numero de colunas conforme o espaço disponível*/
+    grid-auto-rows: 100px;
+    gap: 20px;
+}
+
+/*4. Grid com Posicionamento de Itens e Sobreposição*/
+.sobreposicao {
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 100px;
+    grid-gap: 10px;
+}
+
+.item1 {
+    grid-column: 1 / 3; /*ocupa da coluna 1 até a 3 (2 colunas)*/
+    grid-row: 1 / 3; /*ocupa da linha 1 até a 3 (2 linhas)*/
+}
+
+.item2 {
+    grid-column: 2 / 4; /*ocupa a coluna 2 até a 4 (2 colunas)*/
+    grid-row: 1 / 2; /*ocupa a linha 1*/
+    background-color: rgba(163, 47, 183, 0.715);
+}
+
+.item3 {
+    grid-column: 1/ 4;
+}
+
+.item4 {
+    grid-column: 3 / 4;
+}
+
+/*5. Grid com Áreas Nomeadas e Alinhamento*/
+.areas-nomeadas {
+    grid-template-areas:
+        "cabecalho cabecalho cabecalho"
+        "menu conteudo conteudo"
+        "rodape rodape rodape";
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto;
+    grid-gap: 10px;
+}
+
+.cabecalho {
+    grid-area: cabecalho;
+    background-color: rgb(210, 85, 127);
+}
+
+.menu {
+    grid-area: menu;
+    background-color: rgb(174, 79, 208);
+}
+
+.conteudo {
+    grid-area: conteudo;
+    background-color: rgb(84, 84, 223);
+}
+
+.rodape {
+    grid-area: rodape;
+    background-color: rgb(48, 166, 208);
+}
+
+/* 6. Grid com Grid Aninhado */
+.grid-aninhado {
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 10px;
+}
+
+.subgrid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 5px;
+}
+
+.subitem-grid {
+    background-color: rgb(173, 104, 92);
+    padding: 10px;
+    color: white;
+
+}
+
+/* 7. Exemplo Prático: Layout Completo de Página */
+.layout-pagina {
+    grid-template-areas:
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: auto 300px auto;
+    grid-gap: 10px;
+}
+.header {
+    grid-area: header;
+    background-color: #3f51b5;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+.nav {
+    grid-area: nav;
+    background-color: #f44336;
+    color: white;
+    padding: 20px;
+}
+.main {
+    grid-area: main;
+    background-color: #2196f3;
+    color: white;
+    padding: 20px;
+}
+.aside {
+    grid-area: aside;
+    background-color: #ff9800;
+    color: white;
+    padding: 20px;
+}
+.footer {
+    grid-area: footer;
+    background-color: #4caf50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}

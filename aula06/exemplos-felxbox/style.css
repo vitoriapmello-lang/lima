@@ -1,0 +1,167 @@
+/* Estilos Gerais */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+h2 {
+  margin-top: 40px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+
+/*ativação flex para todos os containers*/
+/*container flex e itens flex*/
+.container-flex {
+    display: flex;
+    background-color: rgb(89, 21, 108);
+    color: aliceblue;
+    gap: 10px; /*espaçamento entre itens- elemento pai*/
+    padding: 10px; 
+}
+
+.item-flex {
+    background-color: rgb(197, 112, 216);
+    padding: 20px;
+    text-align: center;
+}
+
+.direcao-linha {
+    flex-direction: row;
+}
+
+.direcao-coluna {
+    flex-direction: column;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.nowrap {
+    flex-wrap: nowrap;
+}
+/*alinhamento horixontal*/
+
+
+/*4.0*/
+.justificar-inicio {
+    justify-content: start;
+}
+.justificar-centro {
+    justify-content: center;
+}
+.justificar-fim {
+    justify-content: end;
+}
+.justificar-space-between {
+    justify-content: space-between;
+}
+.justificar-space-around {
+    justify-content: space-around;
+}
+.justificar-space-evenly {
+    justify-content: space-evenly;
+}
+
+/*5.0*/
+.alinhar-items .container-flex {
+    height: 300px;
+}
+.alinhar-stretch {
+    align-items: stretch;
+}
+.alinhar-inicio {
+    align-items: start;
+}
+.alinhar-fim {
+    align-items: end;
+}
+.alinhar-centro {
+    align-items: center;
+}
+.alinhar-baseline {
+    align-items: baseline;
+}
+
+/*5.1 alinhamento de linhas */
+.alinhar-conteudo {
+    height: 600px;
+    align-content: start;
+}
+.alinhar-conteudo .caixa {
+    flex: 0 0 30%;
+}
+.caixa {
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+/*6.0 order*/
+.ordem1 {
+    order: 1;
+}
+.ordem2 {
+    order: 2;
+}
+.ordem3 {
+    order: 3;
+}
+
+/*7.0*/
+.exemplo-grow .item-fles {
+    flex-basis: 100px;
+}
+.crescer1 {
+    flex-grow: 1;
+}
+.crescer2 {
+    flex-grow: 2;
+}
+
+/*8.0 align-self*/
+.alinhar-items-individuais .container-flex {
+    height: 300px;
+}
+.self-inicio {
+    align-self: start;
+}
+.self-fim {
+    align-self: end;
+}
+.self-centro {
+    align-self: center;
+}
+
+/*9.0*/
+.menu-nav {
+    background-color: rgb(104, 21, 108);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+.menu-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    background-color: rgb(206, 112, 216);
+    width: 100px;
+}
+
+.menu-nav a:hover {
+    background-color: rgb(254, 182, 249);
+}
+
+/*10*/
+.responsivo {
+    flex-wrap: wrap;
+    justify-content: center;
+}

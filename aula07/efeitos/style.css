@@ -1,0 +1,76 @@
+button {
+    background-color: rgb(91, 10, 88);
+    color:white;
+    transition: background 0.3s;
+    border: none;
+    border-radius: 5%;
+    padding: 10px 20px;
+}
+button:hover {
+    background-color: rgb(129, 95, 131);
+    cursor: pointer
+}
+
+:root{
+  --size: 3rem;          /* tamanho da letra */
+  --purple-speed: 5s;    /* velocidade do gradiente */
+  --blink-speed: 2s;     /* velocidade do piscar */
+}
+
+.purple-blink {
+  font-weight: 800;
+  font-size: var(--size);
+  text-transform: uppercase;
+  letter-spacing: .02em;
+
+  background: linear-gradient(90deg, 
+    #a020f0, 
+    #b266ff, 
+    #d18aff, 
+    #8a2be2, 
+    #c71585, 
+    #a020f0  
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+
+  animation: purpleMove var(--purple-speed) linear infinite,
+             blink var(--blink-speed) ease-in-out infinite;
+
+  display: inline-block;
+  text-align: center;
+  padding: 0.1em 0.25em;
+}
+
+@keyframes purpleMove {
+  0%   { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+@keyframes blink {
+  0%, 49%   { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* img:hover {
+    transform: rotate(360deg);
+    transition: transform 2s ease;
+}
+div:hover {
+    transform: translate(10px, 10px);
+} */
+#div1 {
+    background: linear-gradient(to right, red , yellow);
+}
+#div2 {
+  background: radial-gradient(circle, red, yellow, green);
+  width: 100px;
+}
+img {
+  width: 250px;
+  height: 100%;
+  opacity: 0.8;
+}
